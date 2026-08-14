@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vikhil Kayala | Portfolio</title>
+
+    <meta name="description"
+          content="Personal portfolio of Vikhil Kayala - B.Tech student, programmer and technology enthusiast.">
+
+    <style>
+
+        /* =========================
+           BASIC RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        header {
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            padding: 18px 25px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+
+        /* =========================
+           HOME
+        ========================= */
+
+        #home {
+            min-height: 90vh;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            background: linear-gradient(
+                135deg,
+                #0f172a,
+                #1e3a8a
+            );
+
+            color: white;
+        }
+
+        .home-content {
+            max-width: 850px;
+        }
+
+        .home-content h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .home-content h2 {
+            font-size: 28px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .home-content p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+
+            background: #38bdf8;
+            color: #111827;
+
+            padding: 13px 25px;
+
+            border-radius: 6px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================
+           GENERAL SECTION
+        ========================= */
+
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+
+            font-size: 36px;
+
+            margin-bottom: 45px;
+
+            color: #1e3a8a;
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .profile-photo {
+            width: 250px;
+            height: 250px;
+
+            border-radius: 50%;
+
+            background: #dbeafe;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 70px;
+            font-weight: bold;
+
+            color: #1e3a8a;
+
+            flex-shrink: 0;
+        }
+
+        .about-text {
+            font-size: 17px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills {
+            display: grid;
+
+            grid-template-columns:
+            repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+        .skill {
+            background: white;
+
+            padding: 25px;
+
+            text-align: center;
+
+            border-radius: 10px;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-5px);
+        }
+
+
+        /* =========================
+           EDUCATION
+        ========================= */
+
+        .education {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .education-item {
+            background: white;
+
+            padding: 25px;
+
+            margin-bottom: 20px;
+
+            border-left:
+            5px solid #1e3a8a;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .education-item h3 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .projects {
+            display: grid;
+
+            grid-template-columns:
+            repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+        .project {
+            background: white;
+
+            padding: 25px;
+
+            border-radius: 10px;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        .project h3 {
+            color: #1e3a8a;
+
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            margin-bottom: 15px;
+        }
+
+
+        /* =========================
+           CERTIFICATES
+        ========================= */
+
+        .certificates {
+            display: grid;
+
+            grid-template-columns:
+            repeat(2, 1fr);
+
+            gap: 20px;
+        }
+
+        .certificate {
+            background: white;
+
+            padding: 25px;
+
+            border-radius: 10px;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .certificate h3 {
+            color: #1e3a8a;
+        }
+
+
+        /* =========================
+           RESUME
+        ========================= */
+
+        #resume {
+            text-align: center;
+
+            background: #eaf2ff;
+        }
+
+        #resume p {
+            margin-bottom: 25px;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            display: grid;
+
+            grid-template-columns:
+            1fr 1fr;
+
+            gap: 40px;
+        }
+
+        .contact-info {
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .contact-info h3 {
+            color: #1e3a8a;
+
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin: 15px 0;
+        }
+
+        .contact-info a {
+            color: #1e3a8a;
+        }
+
+
+        /* FORM */
+
+        form {
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            box-shadow:
+            0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        input,
+        textarea {
+            width: 100%;
+
+            padding: 13px;
+
+            margin-bottom: 15px;
+
+            border:
+            1px solid #ccc;
+
+            border-radius: 5px;
+
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 130px;
+
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+
+            padding: 13px;
+
+            background: #1e3a8a;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 5px;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2563eb;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #111827;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .home-content h1 {
+                font-size: 40px;
+            }
+
+            .home-content h2 {
+                font-size: 22px;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .certificates {
+                grid-template-columns: 1fr;
+            }
+
+            .contact {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+
+    <nav>
+
+        <div class="logo">
+            Vikhil<span>.</span>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+
+            <li>
+                <a href="#education">Education</a>
+            </li>
+
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+
+            <li>
+                <a href="#certificates">Certificates</a>
+            </li>
+
+            <li>
+                <a href="#resume">Resume</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section id="home">
+
+    <div class="home-content">
+
+        <h1>
+            Hi, I'm Vikhil Kayala
+        </h1>
+
+        <h2>
+            B.Tech Student | Developer | Technology Enthusiast
+        </h2>
+
+        <p>
+            I am a B.Tech student passionate about
+            programming, web development, artificial
+            intelligence, data science and cybersecurity.
+        </p>
+
+        <a href="#about" class="btn">
+            Know More About Me
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            About Me
+        </h2>
+
+        <div class="about-content">
+
+            <div class="profile-photo">
+                VK
+            </div>
+
+            <div class="about-text">
+
+                <p>
+                    Hello! I am
+                    <strong>Vikhil Kayala</strong>.
+                    I am currently pursuing my
+                    Bachelor of Technology.
+                </p>
+
+                <p>
+                    I am interested in software development,
+                    web development, Python programming,
+                    artificial intelligence, data science
+                    and cybersecurity.
+                </p>
+
+                <p>
+                    I enjoy learning new technologies and
+                    building practical projects that improve
+                    my programming and problem-solving skills.
+                </p>
+
+                <p>
+                    My career goal is to become a skilled
+                    technology professional and contribute
+                    to innovative software projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SKILLS
+========================= -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My Skills
+        </h2>
+
+        <div class="skills">
+
+            <div class="skill">
+                HTML5
+            </div>
+
+            <div class="skill">
+                CSS3
+            </div>
+
+            <div class="skill">
+                JavaScript
+            </div>
+
+            <div class="skill">
+                Python
+            </div>
+
+            <div class="skill">
+                C Programming
+            </div>
+
+            <div class="skill">
+                Data Structures
+            </div>
+
+            <div class="skill">
+                Artificial Intelligence
+            </div>
+
+            <div class="skill">
+                Data Science
+            </div>
+
+            <div class="skill">
+                Cybersecurity
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     EDUCATION
+========================= -->
+
+<section id="education">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Education
+        </h2>
+
+        <div class="education">
+
+            <div class="education-item">
+
+                <h3>
+                    Bachelor of Technology (B.Tech)
+                </h3>
+
+                <p>
+                    <strong>Branch:</strong>
+                    Computing and Data Science with AI
+                </p>
+
+                <p>
+                    <strong>College:</strong>
+                    Your College Name
+                </p>
+
+                <p>
+                    <strong>Year:</strong>
+                    2025 - Present
+                </p>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <h3>
+                    Intermediate / 12th
+                </h3>
+
+                <p>
+                    <strong>College:</strong>
+                    Your College Name
+                </p>
+
+                <p>
+                    <strong>Year:</strong>
+                    2023 - 2025
+                </p>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <h3>
+                    SSC / 10th
+                </h3>
+
+                <p>
+                    <strong>School:</strong>
+                    Your School Name
+                </p>
+
+                <p>
+                    <strong>Year:</strong>
+                    2023
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROJECTS
+========================= -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My Projects
+        </h2>
+
+        <div class="projects">
+
+
+            <div class="project">
+
+                <h3>
+                    Personal Portfolio Website
+                </h3>
+
+                <p>
+                    A responsive portfolio website created
+                    to showcase my education, skills,
+                    projects and resume.
+                </p>
+
+                <strong>
+                    Technologies:
+                </strong>
+
+                HTML, CSS, JavaScript
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    Bright Future Academy
+                </h3>
+
+                <p>
+                    A frontend educational website containing
+                    Home, About, Courses, Gallery and
+                    Contact sections.
+                </p>
+
+                <strong>
+                    Technologies:
+                </strong>
+
+                HTML, CSS, JavaScript
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    Python Project
+                </h3>
+
+                <p>
+                    A Python project demonstrating
+                    programming concepts, object-oriented
+                    programming and problem solving.
+                </p>
+
+                <strong>
+                    Technology:
+                </strong>
+
+                Python
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CERTIFICATES
+========================= -->
+
+<section id="certificates">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Certificates
+        </h2>
+
+        <div class="certificates">
+
+
+            <div class="certificate">
+
+                <h3>
+                    Python Certificate
+                </h3>
+
+                <p>
+                    Add your Python course or certification
+                    details here.
+                </p>
+
+            </div>
+
+
+            <div class="certificate">
+
+                <h3>
+                    Web Development Certificate
+                </h3>
+
+                <p>
+                    Add your web development certification
+                    details here.
+                </p>
+
+            </div>
+
+
+            <div class="certificate">
+
+                <h3>
+                    Cybersecurity Certificate
+                </h3>
+
+                <p>
+                    Add your cybersecurity certification
+                    details here.
+                </p>
+
+            </div>
+
+
+            <div class="certificate">
+
+                <h3>
+                    Other Certificate
+                </h3>
+
+                <p>
+                    Add your other achievements or
+                    certifications here.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     RESUME
+========================= -->
+
+<section id="resume">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My Resume
+        </h2>
+
+        <p>
+            Download my resume to learn more about
+            my education, skills, projects and experience.
+        </p>
+
+        <a
+            href="resume.pdf"
+            class="btn"
+            download
+        >
+            Download Resume
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Contact Me
+        </h2>
+
+        <div class="contact">
+
+
+            <div class="contact-info">
+
+                <h3>
+                    Contact Information
+                </h3>
+
+                <p>
+                    📧
+                    <strong>Email:</strong>
+                    yourmail@gmail.com
+                </p>
+
+                <p>
+                    📱
+                    <strong>Phone:</strong>
+                    +91 XXXXX XXXXX
+                </p>
+
+                <p>
+                    📍
+                    <strong>Location:</strong>
+                    India
+                </p>
+
+                <p>
+                    💻
+                    <strong>GitHub:</strong><br>
+
+                    <a href="https://github.com/vikhilkayala03-arch"
+                       target="_blank">
+
+                        github.com/vikhilkayala03-arch
+
+                    </a>
+                </p>
+
+                <p>
+                    🔗
+                    <strong>LinkedIn:</strong><br>
+
+                    <a href="#"
+                       target="_blank">
+
+                        Add your LinkedIn profile
+
+                    </a>
+                </p>
+
+            </div>
+
+
+            <form
+                onsubmit="sendMessage(event)"
+            >
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <input
+                    type="text"
+                    placeholder="Subject"
+                    required
+                >
+
+                <textarea
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 Vikhil Kayala.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Personal Portfolio Website
+    </p>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+    function sendMessage(event) {
+
+        event.preventDefault();
+
+        alert(
+            "Thank you for contacting me!"
+        );
+
+    }
+
+</script>
+
+
+</body>
+</html>
